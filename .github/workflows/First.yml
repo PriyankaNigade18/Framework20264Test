@@ -36,13 +36,11 @@ jobs:
         run: npx playwright test --project=ui
         env:
           ENV: ${{ github.event.inputs.environment || 'qa'}}
-          APPURL: ${{ secrets.APP_URL }}
+          APP_URL: ${{ secrets.APP_URL }}
           APPUSERNAME: ${{ secrets.APPUSERNAME }}
           APPPASSWORD: ${{ secrets.APPPASSWORD }}
           PROODUCTNAME: ${{ secrets.PRODUCTNAME }}
-          APIURL: ${{ secrets.API_URL }}
-          APITOKEN: ${{ secrets.APITOKEN }}
-          
+                    
 
       - name: Upload HTML Report
         if: always()
