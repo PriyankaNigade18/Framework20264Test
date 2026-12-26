@@ -39,7 +39,7 @@ jobs:
           APP_URL: ${{ secrets.APP_URL }}
           APPUSERNAME: ${{ secrets.APPUSERNAME }}
           APPPASSWORD: ${{ secrets.APPPASSWORD }}
-          PROODUCTNAME: ${{ secrets.PRODUCTNAME }}
+          PRODUCTNAME: ${{ secrets.PRODUCTNAME }}
                     
 
       - name: Upload HTML Report
