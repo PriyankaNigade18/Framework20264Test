@@ -64,7 +64,7 @@ for(let product of allProduct)
 
 
 //click on Add to cart button
-await this.addToCartButton.waitFor({state:'visible'});
+await this.addToCartButton.first().waitFor({state:'visible'});
 await this.addToCartButton.click();
 console.log("Product added to cart: "+productName);
 
