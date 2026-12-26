@@ -60,7 +60,7 @@ test("Test for Checkout button functinality",async({page,cartPage})=>{
 
     await cartPage.navigateToCartPage();
     await cartPage.clickCheckoutButton();
-
+    page.waitForTimeout(1000);
     expect(await cartPage.getCheckoutPageHeadingText()).toBe("Checkout: Your Information");
     console.log("User navigated to Checkout page!");
     
