@@ -1,0 +1,12 @@
+
+{
+    "firstname" : "Priyanka",
+    "lastname" : "Nigade",
+    "totalprice" : 888,
+    "depositpaid" : true,
+    "bookingdates" : {
+        "checkin" : "2026-12-20",
+        "checkout" : "2026-12-21"
+    },
+    "additionalneeds" : "Breakfast"
+}

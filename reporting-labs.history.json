@@ -1,0 +1,560 @@
+[
+ {
+  "time": 1797763184150,
+  "duration": 48589.814,
+  "passed": 24,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 24,
+  "tests": {
+   "chromium::tests/cartpagetest.spec.ts::Test for count of total product from cart": [
+    "p",
+    14062
+   ],
+   "chromium::tests/cartpagetest.spec.ts::Test for get the cart product detials": [
+    "p",
+    14177
+   ],
+   "chromium::tests/cartpagetest.spec.ts::Test for remove product": [
+    "p",
+    14829
+   ],
+   "chromium::tests/cartpagetest.spec.ts::Test for Continue shopping button feature": [
+    "p",
+    14019
+   ],
+   "chromium::tests/cartpagetest.spec.ts::Test for Checkout button functinality": [
+    "p",
+    15206
+   ],
+   "chromium::tests/checkoutpagetest.spec.ts::Test for Checkout Process": [
+    "p",
+    14460
+   ],
+   "chromium::tests/checkoutpagetest.spec.ts::Test for cancel checkout process": [
+    "p",
+    7841
+   ],
+   "chromium::tests/inventorypagetest.spec.ts::Test for Total product count": [
+    "p",
+    6507
+   ],
+   "chromium::tests/inventorypagetest.spec.ts::Test for product details": [
+    "p",
+    6759
+   ],
+   "chromium::tests/inventorypagetest.spec.ts::Test for Adding product into Cart": [
+    "p",
+    6678
+   ],
+   "chromium::tests/inventorypagetest.spec.ts::Test for ProductSort as per label Name (A to Z)": [
+    "p",
+    5893
+   ],
+   "chromium::tests/inventorypagetest.spec.ts::Test for ProductSort as per label Name (Z to A)": [
+    "p",
+    3970
+   ],
+   "chromium::tests/inventorypagetest.spec.ts::Test for ProductSort as per label Price (low to high)": [
+    "p",
+    9950
+   ],
+   "chromium::tests/inventorypagetest.spec.ts::Test for ProductSort as per label Price (high to low)": [
+    "p",
+    7321
+   ],
+   "chromium::tests/loginpagetest.spec.ts::Test for  url of application": [
+    "p",
+    6761
+   ],
+   "chromium::tests/loginpagetest.spec.ts::Test for login page title": [
+    "p",
+    4793
+   ],
+   "chromium::tests/loginpagetest.spec.ts::Test for Login functionality with valid credentials": [
+    "p",
+    5723
+   ],
+   "chromium::tests/loginpagetest.spec.ts::Test for Invalid login": [
+    "p",
+    4911
+   ],
+   "chromium::tests/loginpagetest.spec.ts::Test for Invalid login with standard_user ": [
+    "p",
+    5352
+   ],
+   "chromium::tests/loginpagetest.spec.ts::Test for Invalid login with problem_user ": [
+    "p",
+    3726
+   ],
+   "chromium::tests/loginpagetest.spec.ts::Test for Invalid login with error_user ": [
+    "p",
+    3705
+   ],
+   "chromium::tests/overviewpagetest.spec.ts::Test for get the product details from Overview page": [
+    "p",
+    6461
+   ],
+   "chromium::tests/overviewpagetest.spec.ts::Test for Payment details": [
+    "p",
+    5050
+   ],
+   "chromium::tests/overviewpagetest.spec.ts::Test for Complete purches with successMessage": [
+    "p",
+    4968
+   ]
+  }
+ },
+ {
+  "time": 1797763817337,
+  "duration": 2504.244999999879,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc01_GetRequest.spec.ts::Test for GET Request: get all bookingIds": [
+    "p",
+    1182
+   ]
+  }
+ },
+ {
+  "time": 1797763913979,
+  "duration": 2306.9179999998305,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc01_GetRequest.spec.ts::Test for GET Request: get all bookingIds": [
+    "p",
+    726
+   ]
+  }
+ },
+ {
+  "time": 1797764075802,
+  "duration": 2768.435999999987,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc01_GetRequest.spec.ts::Test for GET Request: get all bookingIds": [
+    "p",
+    947
+   ]
+  }
+ },
+ {
+  "time": 1797764215793,
+  "duration": 2167.19299999997,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc01_GetRequest.spec.ts::Test for GET Request: get all bookingIds": [
+    "p",
+    888
+   ]
+  }
+ },
+ {
+  "time": 1797764543142,
+  "duration": 1802.132,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc01_GetRequest.spec.ts::Test for GET request with BaseUrl": [
+    "p",
+    737
+   ]
+  }
+ },
+ {
+  "time": 1797764717605,
+  "duration": 1857.5959999999998,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc01_GetRequest.spec.ts::Test for GET request with BaseUrl": [
+    "p",
+    934
+   ]
+  }
+ },
+ {
+  "time": 1797765181246,
+  "duration": 1400.0240000000003,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc01_GetRequest.spec.ts::Get Request with path and query parameters": [
+    "p",
+    681
+   ]
+  }
+ },
+ {
+  "time": 1797765367153,
+  "duration": 1488.756,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc01_GetRequest.spec.ts::Get Request with path and query parameters": [
+    "p",
+    777
+   ]
+  }
+ },
+ {
+  "time": 1797766313075,
+  "duration": 1225.2689999999998,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc01_GetRequest.spec.ts::Test for RestAPI dev app for Get request with parameters": [
+    "p",
+    327
+   ]
+  }
+ },
+ {
+  "time": 1797766960222,
+  "duration": 2456.603000000003,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    759
+   ]
+  }
+ },
+ {
+  "time": 1797767021859,
+  "duration": 1620.719,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    722
+   ]
+  }
+ },
+ {
+  "time": 1797767564628,
+  "duration": 1444.2110000000002,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    743
+   ]
+  }
+ },
+ {
+  "time": 1797767794985,
+  "duration": 1499.206,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    782
+   ]
+  }
+ },
+ {
+  "time": 1797767965488,
+  "duration": 1683.6059999999998,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    718
+   ]
+  }
+ },
+ {
+  "time": 1797768108850,
+  "duration": 1722.1809999999998,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    797
+   ]
+  }
+ },
+ {
+  "time": 1797768331088,
+  "duration": 1396.5959999999998,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    700
+   ]
+  }
+ },
+ {
+  "time": 1797768583033,
+  "duration": 1481.737,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    711
+   ]
+  }
+ },
+ {
+  "time": 1797768665819,
+  "duration": 1783.001,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    797
+   ]
+  }
+ },
+ {
+  "time": 1797768732136,
+  "duration": 1592.2220000000002,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    798
+   ]
+  }
+ },
+ {
+  "time": 1797768792875,
+  "duration": 1802.9139999999998,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    737
+   ]
+  }
+ },
+ {
+  "time": 1797768836521,
+  "duration": 1706.0190000000002,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc02_PostRequest.spec.ts::Test for First Post Request with Copy and paste payload": [
+    "p",
+    727
+   ]
+  }
+ },
+ {
+  "time": 1797770108533,
+  "duration": 1069.037,
+  "passed": 0,
+  "failed": 1,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc03_PostRequestWithFilePayload.spec.ts::Test for Post Request with Json File payload": [
+    "f",
+    55
+   ]
+  }
+ },
+ {
+  "time": 1797770153679,
+  "duration": 1973.063,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc03_PostRequestWithFilePayload.spec.ts::Test for Post Request with Json File payload": [
+    "p",
+    731
+   ]
+  }
+ },
+ {
+  "time": 1797770279472,
+  "duration": 1652.932,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc03_PostRequestWithFilePayload.spec.ts::Test for Post Request with Json File payload": [
+    "p",
+    780
+   ]
+  }
+ },
+ {
+  "time": 1797771029398,
+  "duration": 2089.125,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc04_SerialAPIChaining.spec.ts::This is Api chaining › Post: Create new booking": [
+    "p",
+    802
+   ]
+  }
+ },
+ {
+  "time": 1797771059913,
+  "duration": 1658.656,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc04_SerialAPIChaining.spec.ts::This is Api chaining › Post: Create new booking": [
+    "p",
+    705
+   ]
+  }
+ },
+ {
+  "time": 1797771373059,
+  "duration": 2164.181,
+  "passed": 2,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 2,
+  "tests": {
+   "chromium::tests/api/Tc04_SerialAPIChaining.spec.ts::This is Api chaining › Post: Create new booking": [
+    "p",
+    745
+   ],
+   "chromium::tests/api/Tc04_SerialAPIChaining.spec.ts::This is Api chaining › GET request: get the booking details": [
+    "p",
+    653
+   ]
+  }
+ },
+ {
+  "time": 1797771705796,
+  "duration": 1577.989,
+  "passed": 1,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 1,
+  "tests": {
+   "chromium::tests/api/Tc04_SerialAPIChaining.spec.ts::This is Api chaining › Post Request: Create Token for update and delete": [
+    "p",
+    706
+   ]
+  }
+ },
+ {
+  "time": 1797772146875,
+  "duration": 3516.7479999999996,
+  "passed": 4,
+  "failed": 0,
+  "flaky": 0,
+  "skipped": 0,
+  "total": 4,
+  "tests": {
+   "chromium::tests/api/Tc04_SerialAPIChaining.spec.ts::This is Api chaining › Post: Create new booking": [
+    "p",
+    706
+   ],
+   "chromium::tests/api/Tc04_SerialAPIChaining.spec.ts::This is Api chaining › GET request: get the booking details": [
+    "p",
+    614
+   ],
+   "chromium::tests/api/Tc04_SerialAPIChaining.spec.ts::This is Api chaining › Post Request: Create Token for update and delete": [
+    "p",
+    622
+   ],
+   "chromium::tests/api/Tc04_SerialAPIChaining.spec.ts::This is Api chaining › PUT Request: Test for Full booking update": [
+    "p",
+    606
+   ]
+  }
+ }
+]
