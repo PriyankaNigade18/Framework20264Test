@@ -35,7 +35,7 @@ export default defineConfig({
   reporter: [['html', { 
 outputFolder: 'reports/html-report', 
 open: 'never' 
-}] 
+}],["allure-playwright"] 
 ],
   /* Shared settings for all the projects below. See https://playwright.dev/docs/api/class-testoptions. */
   use: {
